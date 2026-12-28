@@ -1,0 +1,3 @@
+# Optional local speech-to-text fallback.
+# The current code attempts this only when Groq returns HTTP 429.
+faster-whisper

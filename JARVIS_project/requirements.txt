@@ -1,0 +1,18 @@
+# Main laptop/backend dependency entry point.
+# requirements-esp.txt is retained from the supplied project and provides
+# audio, browser automation, and Windows media integration packages.
+
+-r requirements-esp.txt
+
+# FastAPI application and local server
+fastapi
+uvicorn[standard]
+
+# Configuration, HTTP clients, and numeric audio processing
+python-dotenv
+httpx
+numpy
+
+# Laptop wake-word inference
+openwakeword
+onnxruntime

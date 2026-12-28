@@ -1,0 +1,4 @@
+.env
+logs/
+models/
+__pycache__/

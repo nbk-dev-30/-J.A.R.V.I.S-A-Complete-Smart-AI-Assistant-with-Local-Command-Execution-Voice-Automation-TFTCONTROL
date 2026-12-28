@@ -1,0 +1,62 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+**/secrets.h
+!**/secrets.h.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Python environments and generated files
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.ipynb_checkpoints/
+
+# Browser state, profiles, and downloaded browser data
+**/browser_profile/
+**/playwright/.cache/
+**/ms-playwright/
+**/Default/
+**/GPUCache/
+**/ShaderCache/
+**/Code Cache/
+
+# Local JARVIS configuration and state
+JARVIS_project/config/directories.json
+JARVIS_project/config/personality.json
+JARVIS_project/logs/*
+!JARVIS_project/logs/.keep
+JARVIS_project/screen_test.jpg
+JARVIS_project/logs/last_click.jpg
+
+# Downloaded local Kokoro models (large; use backend.voice.download_voice)
+JARVIS_project/models/
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+node_modules/
+.pio/
+.vscode/
+.idea/
+*.tmp
+*.part
+*.log
+
+# OS noise
+.DS_Store
+Thumbs.db

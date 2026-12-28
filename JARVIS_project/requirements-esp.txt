@@ -1,0 +1,10 @@
+kokoro-onnx
+soundfile
+websockets>=15
+pillow
+playwright
+pyautogui
+winrt-runtime; sys_platform == "win32"
+winrt-Windows.Media.Control; sys_platform == "win32"
+winrt-Windows.Foundation; sys_platform == "win32"
+winrt-Windows.Foundation.Collections; sys_platform == "win32"
